@@ -1,6 +1,6 @@
 No puedo decir exactamente lo que debe existir aqui por ahora, pero esta lengua es un objectivo. Un poco indirecto, sin embargo no es el tiempo de decir nada.
 
-> -No, no --exclamo mistress Gudmige, que vino a
+>"No, no --exclamo mistress Gudmige, que vino a
 interponerse entre ellos en un acceso de dolor-; no,
 no, Daniel. En el estado en que estás, no. Irás a
 buscarla pronto, mi pobre Dan, es muy justo; pero
@@ -22,4 +22,4 @@ le oí llorar, en lugar de ponerme de rodillas, como
 tenía ganas de hacer para pedirles perdón por el
 dolor que les había causado y para maldecir a Steerforth,
 hice más: di a mi corazón oprimido el mismo
-desahogo, y lloré con ellos.
+desahogo, y lloré con ellos."
