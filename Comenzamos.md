@@ -1,0 +1,1 @@
+No puedo decir exactamente lo que debe existir aqui por ahora, pero esta lengua es un objectivo. Un poco indirecto, sin embargo no es el tiempo de decir nada.
