@@ -1,1 +1,1 @@
-Welcome to the OnCommence wiki!
+This repository is in for a wiki. I will update this progressively, step by step. 
